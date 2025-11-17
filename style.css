@@ -1,0 +1,191 @@
+/* Reset dasar */
+body, h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigasi */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 105, 92, 0.9);
+  color: white;
+  padding: 1rem 2rem;
+  position: relative;
+  z-index: 10;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Background dan overlay */
+.bg-full {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  position: relative;
+  color: white;
+}
+
+.bg-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.bg-content {
+  position: relative;
+  z-index: 2;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+/* Tombol menu landing */
+.menu-buttons a {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 1rem 2rem;
+  background-color: white;
+  color: #00695c;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.menu-buttons a:hover {
+  background-color: #b2dfdb;
+}
+
+/* Wisata grid */
+.wisata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem 1rem;
+}
+
+.wisata-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.wisata-card:hover {
+  transform: translateY(-5px);
+}
+
+.wisata-card h3 {
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.wisata-card p {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.map-button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: #43a047;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.map-button:hover {
+  background-color: #2e7d32;
+}
+
+/* Galeri grid */
+.galeri-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem 1rem;
+}
+
+.galeri-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.galeri-card:hover {
+  transform: scale(1.03);
+}
+
+.galeri-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.galeri-card h3 {
+  color: #004d40;
+  margin-bottom: 0.3rem;
+}
+
+.galeri-card p {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* Footer */
+footer {
+  background-color: rgba(0, 77, 64, 0.9);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+  z-index: 10;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu-buttons a {
+    display: block;
+    margin: 1rem auto;
+  }
+
+  .bg-content {
+    padding: 2rem 1rem;
+  }
+}
